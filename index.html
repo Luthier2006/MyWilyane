@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="website icon" type="png" href="./loveeeeeee.jpg">
+  <title>Para Vc, meu bb ❤️</title>
+<style>
+  :root {
+    --bg:#0f1020;
+    --accent:#ff6b9a;
+    --glass:rgba(255,255,255,0.04);
+}
+  * {
+    box-sizing:border-box;
+}
+  html, body {
+    height:100%;
+    margin:0;
+    font-family:system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial;
+    color:#e9e9f1;
+    background:linear-gradient(180deg,#740000 0%, #37004d 60%);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+  .wrap {
+    width:min(960px,94%);
+    background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);
+    border-radius:18px;
+    padding:28px;
+    box-shadow:0 10px 40px rgba(159, 10, 189, 0.548);
+    backdrop-filter:blur(6px);
+}
+  header {
+    display:flex;
+    gap:16px;
+    align-items:center;
+}
+  .heart {
+    font-size: 80px;
+}
+  h3 {
+    color: #ff6b9a;
+}
+  strong {
+    color: #f700ff;
+}
+  h1 {
+    margin:0;
+    font-size:1.5rem;
+}
+  p.lead {
+    margin:6px 0 0;
+    color:#cfcfe8;
+}
+  .actions {
+    margin-top:22px;
+    display:flex;
+    gap:12px;
+    flex-wrap:wrap;
+}
+  .btn {
+    background:linear-gradient(90deg,var(--accent),#ff8fb2);
+    border:0;
+    padding:12px 18px;
+    border-radius:12px;
+    color:white;
+    font-weight:600;
+    cursor:pointer;
+    box-shadow:0 8px 30px rgba(255,107,154,0.12);
+    transform:translateY(0);
+    transition:transform .18s ease;
+}
+  .btn:active {
+    transform:translateY(2px);
+}
+  .secondary {
+    background:transparent;
+    border:1px solid rgba(255,255,255,0.06);
+    color:#f3e9f1;
+}
+    .card {
+        margin-top:20px;
+        background:linear-gradient(180deg,#740000 0%, #37004d 60%);
+        padding:18px;
+        border-radius:14px;
+    }
+    .hidden {
+        display:none;
+    }
+    .message {
+        font-size:1.05rem;
+        line-height:1.5;
+    }
+    .name-input {
+        width:100%;
+        padding:10px;
+        border-radius:10px;
+        border:1px solid rgba(255,255,255,0.04);
+        background:transparent;
+        color:inherit;
+    }
+    .hearts {
+        position:fixed;
+        left:0;
+        top:0;
+        pointer-events:none;
+        width:100%;
+        height:100%;
+        overflow:hidden;
+    }
+    .heart-burst {
+        position:absolute;
+        opacity:0;
+        animation:burst 1200ms linear forwards;
+    }
+    @keyframes burst {
+        0% {
+            transform:translateY(0) scale(.2);
+            opacity:1;
+        }
+        100% {
+            transform:translateY(-320px) translateX(80px) scale(1.2);
+            opacity:0;
+        }
+    }
+    @media (max-width:520px) {
+        h1 {
+            font-size:1.25rem;
+        }
+    }
+    .msg {
+            font-size: 3rem;
+            font-weight: 700;
+            border-right: 4px solid #f700ff;
+            width: 26ch;
+            animation: intermit 1.5s infinite,
+                typ 15s infinite steps(26);
+            overflow: hidden;
+            white-space: nowrap;
+        }
+        .msg span {
+            color: #f700ff;
+        }
+        @keyframes intermit {
+            50% {
+                border-right-color: transparent;
+            }
+        }
+        @keyframes typ {
+            0% {
+                width: 0;
+            }
+            40% {
+                width: 25ch;
+            }
+            60% {
+                width: 25ch;
+            }
+            100% {
+                width: 0;
+            }
+        }
+
+@media screen and (max-width: 768px) {
+  html, body {
+    font-size: 15px;
+    padding: 0 8px;
+    overflow-x: hidden;
+  }
+
+  .wrap {
+    width: 100%;
+    padding: 18px;
+    margin: 0 6px;
+    box-shadow: 0 6px 20px rgba(159, 10, 189, 0.4);
+  }
+
+  header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .heart {
+    font-size: 60px;
+  }
+
+  .msg {
+    font-size: 1.6rem;
+    width: 100%;
+    white-space: normal;
+    border-right: none;
+    animation: none;
+    text-align: center;
+  }
+
+  .msg span {
+    display: block;
+  }
+
+  .lead {
+    font-size: 1rem;
+    line-height: 1.5;
+  }
+
+  .btn {
+    width: 100%;
+    padding: 14px;
+    font-size: 1.1rem;
+  }
+
+  .card {
+    padding: 14px;
+    font-size: 1rem;
+  }
+
+  ul {
+    padding-left: 18px;
+  }
+
+  .hearts {
+    display: none;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .heart {
+    font-size: 48px;
+  }
+
+  h1, h3 {
+    font-size: 1.2rem;
+  }
+
+  .message {
+    font-size: 1rem;
+  }
+}
+
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="heart" aria-hidden>😍</div>
+      <div>
+      <div class="msg">Para você, minha Wilyane 💌</div> 
+      <p class="lead">Você é o meu maior presente. Quero poder cuidar de você, e pensar em você todos os dias da minha vida...</p>
+    </div>
+  </header>
+
+<div class="actions">
+    <button id="openBtn" class="btn">(^///^)</button>
+</div>
+
+<div id="content" class="card hidden" aria-hidden="true">
+    <p class="message" id="greeting">
+    Oiii, <span id="herName">Wilyane</span> —
+    <br>Eu sou grato por ter vc ao meu lado, minha maior companhia. <br>
+    Quando eu pensei que eu não teria mais ninguém, vc apareceu para mudar minha vida. <br>
+    Onde eu jamais pensei que haveria amor em minha vida, encontrei vc...</p>
+    <h3>🥰😍😘</h3>
+    <p class="message">
+      Em teu olhar, acendo a chama pura,<br>
+      Que em minha alma cresce sem cessar,<br>
+      Teu nome é sol que toda dor cura.
+    </p>
+    <p class="message2">
+      E quando o vento ousa me lembrar, <br>
+      Do doce timbre da tua voz serena, <br>
+      Meu coração se inflama ao te sonhar.
+    </p>
+    <p class="message">
+      Em teus abraços, morre toda pena,<br>
+      E o tempo curva-se à tua doçura,<br>
+      Pois teu amor é luz que não condena.
+    </p>
+    <p class="message">
+      Mesmo que a noite em sombra se perdura, <br>
+      Teu nome ainda brilha no meu ser, <br>
+      És minha paz, meu sonho e minha cura.
+    </p>
+    <p class="message">
+      Se um dia o céu deixar de florescer, <br>
+      E a lua calar seu canto em desatino, <br>
+      Ainda em mim teu lume há de viver.
+    </p>
+    <p class="message">
+      Que amor é este, vasto e cristalino, <br>
+      Que em meu peito inflama a eternidade, <br>
+      E me conduz ao mais divino destino?
+    </p>
+    <p class="message">
+      Por ti respiro, ó doce divindade, <br>
+      Pois no teu ser me encontro e me consumo, <br>
+      Amor que é fogo, fé e claridade.
+    </p>
+    <p style="margin-top:12px">— Beijo, <strong>Seu garotinho fofo...</strong></p>
+</div>
+<div class="hearts" id="hearts"></div>
+
+<audio id="bgm" autoplay loop>
+  <source src="./sorrisoResplandece.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+    const openBtn = document.getElementById('openBtn');
+    const content = document.getElementById('content');
+    const bgm = document.getElementById('bgm');
+    const hearts = document.getElementById('hearts');
+    const nameInput = document.getElementById('nameInput');
+    const applyName = document.getElementById('applyName');
+    const herNameSpan = document.getElementById('herName');
+
+    openBtn.addEventListener('click', ()=>{
+      content.classList.remove('hidden');
+      content.setAttribute('aria-hidden','false');
+      burstHearts(10);
+      openBtn.textContent = 'Abriuuuuuu ❤️';
+      openBtn.disabled = true;
+    });
+
+    function burstHearts(n){
+      for(let i=0;i<n;i++){
+        const el = document.createElement('div');
+        el.className='heart-burst';
+        el.style.left = (20 + Math.random()*60) + '%';
+        el.style.bottom = '-20px';
+        el.style.width = (10 + Math.random()*28)+'px';
+        el.style.height = el.style.width;
+        el.style.background = 'radial-gradient(circle at 30% 30%, rgba(255,255,255,0.8), transparent), linear-gradient(90deg,#ff9db7,#ff6b9a)';
+        el.style.borderRadius='50% 50% 50% 50% / 60% 60% 40% 40%';
+        hearts.appendChild(el);
+        setTimeout(()=>el.remove(),1200);
+      }
+    }
+
+    window.addEventListener('load', () => {
+      const playPromise = bgm.play();
+      if(playPromise !== undefined){
+        playPromise.catch(() => {
+          document.body.addEventListener('click', () => {
+            bgm.play();
+          }, {once:true});
+        });
+      }
+    });
+</script>
+</body>
+</html>
